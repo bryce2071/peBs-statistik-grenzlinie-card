@@ -18,7 +18,7 @@
  * Bearbeiten-Dialog (seit 1.1.0): oben der Editor der Statistik-Grafik von Home Assistant,
  * darunter die Einstellungen der Grenzlinie.
  *
- * Quelle: https://github.com/bryce2071/statistik-grenzlinie-card (MIT-Lizenz)
+ * Quelle: https://github.com/bryce2071/peBs-statistik-grenzlinie-card (MIT-Lizenz)
  */
 (() => {
   const TAG = "statistik-grenzlinie-card";
