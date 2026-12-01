@@ -665,7 +665,7 @@
   window.customCards = window.customCards || [];
   window.customCards.push({
     type: TAG,
-    name: "Statistik-Grafik mit Grenzlinie",
+    name: "peBs Statistik-Grafik mit Grenzlinie",
     description: "Statistik-Grafik mit roter Linie bei der eingestellten Obergrenze, sobald ein Wert darüber liegt.",
   });
   console.info(`%c STATISTIK-GRENZLINIE-CARD %c ${VERSION} `, "color:#fff;background:#db4437;font-weight:600", "color:#db4437");

@@ -14,7 +14,7 @@ when a value in the visible period exceeds it. German user interface.*
 
 1. **Einstellungen → Marketplace → Über Link hinzufügen** und
    `https://github.com/bryce2071/peBs-statistik-grenzlinie-card` eintragen (Typ *Dashboard*), dann
-   **Statistik-Grafik mit Grenzlinie** herunterladen. Die Ressource trägt der Marketplace selbst ein.
+   **peBs Statistik-Grafik mit Grenzlinie** herunterladen. Die Ressource trägt der Marketplace selbst ein.
 2. Browser bzw. App einmal neu laden. Danach steht die Karte in der Kartenauswahl.
 
 ## Beispiel
