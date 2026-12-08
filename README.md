@@ -53,6 +53,10 @@ darunter die Einstellungen der Grenzlinie: Wert (leer = Obergrenze der Y-Achse),
 oder aus und ein eigener Text. Enthält die Konfiguration etwas, das der eingebaute Editor nicht kennt,
 blendet die Karte ihn aus und verweist auf den Code-Editor.
 
+## Markieren und kopieren
+
+Texte und Zahlen lassen sich markieren – am Handy lange antippen, am Rechner mit der Maus ziehen oder doppelt klicken – und dann wie gewohnt kopieren. Home Assistant sperrt das im Dashboard sonst. Ein Tipp in die Grafik zeigt die Werte ihres Tooltips als Zettel. Der Zettel bleibt stehen, bis du daneben tippst, lässt sich markieren und kopiert mit „Kopieren“ alles.
+
 ## Hinweise
 
 - Die Linie wird in die Grafik von Home Assistant eingesetzt (ECharts, ab Home Assistant 2025.2). Ändert
